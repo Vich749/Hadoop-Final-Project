@@ -1,0 +1,25 @@
+# Hadoop runtime data
+hadoopdata/
+data/
+tmp/
+
+# Logs
+*.log
+logs/
+
+# Credentials and private keys
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+.ssh/
+
+# Runtime files
+*.pid
+*.out
+*.class
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
